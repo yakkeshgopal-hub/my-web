@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hello, world</title>
+<style>
+  :root {
+    --bg: #f3f6f4;
+    --text: #17302b;
+    --muted: #54695f;
+    --accent: #1f6f5c;
+    --accent-text: #ffffff;
+    --surface: #ffffff;
+    --line: #d5e0da;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1a17;
+      --text: #e6f0eb;
+      --muted: #9bb2a8;
+      --accent: #5fc4a6;
+      --accent-text: #0f1a17;
+      --surface: #16241f;
+      --line: #27403a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 1.5rem; }
+
+  header { border-bottom: 1px solid var(--line); }
+  header .wrap {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 1.25rem; padding-bottom: 1.25rem;
+    font-family: system-ui, sans-serif;
+  }
+  .brand { font-weight: 700; text-decoration: none; }
+  nav a { margin-left: 1.25rem; text-decoration: none; color: var(--muted); }
+  nav a:hover { color: var(--text); }
+
+  .hero { padding: 5rem 0 3.5rem; }
+  h1 { font-size: clamp(2.4rem, 7vw, 3.8rem); line-height: 1.1; margin: 0 0 1.25rem; letter-spacing: -0.02em; }
+  .hero p { font-size: 1.2rem; color: var(--muted); max-width: 34rem; margin: 0 0 2rem; }
+  .button {
+    display: inline-block; padding: 0.8rem 1.5rem; border-radius: 6px;
+    background: var(--accent); color: var(--accent-text);
+    font-family: system-ui, sans-serif; font-weight: 600; text-decoration: none;
+  }
+  .button:hover { filter: brightness(1.08); }
+
+  section { padding: 2.5rem 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.6rem; margin: 0 0 1rem; }
+  .items { display: grid; gap: 1.25rem; }
+  .item { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 1.25rem 1.5rem; }
+  .item h3 { margin: 0 0 0.35rem; font-size: 1.15rem; }
+  .item p { margin: 0; color: var(--muted); }
+
+  footer { padding: 2rem 0 3rem; color: var(--muted); font-family: system-ui, sans-serif; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#top">My Website</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap">
+      <div class="hero">
+        <h1>A simple place on the internet.</h1>
+        <p>This is a starter page. Replace this text with a short sentence about who you are or what your site is for.</p>
+        <a class="button" href="#contact">Get in touch</a>
+      </div>
+
+      <section id="about">
+        <h2>About</h2>
+        <p>Write a few sentences here. Tell visitors what you do, what you care about, or why this site exists.</p>
+      </section>
+
+      <section id="work">
+        <h2>Work</h2>
+        <div class="items">
+          <div class="item">
+            <h3>First project</h3>
+            <p>A short description of something you made or did.</p>
+          </div>
+          <div class="item">
+            <h3>Second project</h3>
+            <p>Another short description. Add or remove items as needed.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>Reach me at <a href="mailto:you@example.com">you@example.com</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 My Website</div>
+  </footer>
+</body>
+</html>
